@@ -34,8 +34,6 @@ The dataset contains business-related records such as:
 - Profit
 - Orders
 
-*(Dataset may vary depending on the project.)*
-
 ---
 
 ## 📈 Dashboard Features
@@ -61,13 +59,9 @@ The dataset contains business-related records such as:
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
+Example : <img width="956" height="692" alt="Screenshot 2026-07-27 122955" src="https://github.com/user-attachments/assets/df373873-fe91-42b1-aad2-c3e69c426c80" />
 
-Example:
 
-![Dashboard Screenshot](dashboard.png)
-
----
 
 ## 📁 Project Structure
 
